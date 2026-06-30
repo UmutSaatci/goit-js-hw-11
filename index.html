@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixabay Image Search</title>
+    <script type="module" crossorigin src="/vanilla-app-template/index.js"></script>
+    <link rel="modulepreload" crossorigin href="/vanilla-app-template/assets/vendor-B07T6_gy.js">
+    <link rel="stylesheet" crossorigin href="/vanilla-app-template/assets/styles-CKcrdJ9m.css">
+  </head>
+  <body>
+    <div class="container">
+      <form class="form-search">
+        <input
+          type="text"
+          class="form-input"
+          placeholder="Search images..."
+          required
+        />
+        <button type="submit" class="form-button">Search</button>
+      </form>
+
+      <div id="loader" class="loader-container is-hidden">
+        <span class="loader"></span>
+      </div>
+
+      <ul class="gallery"></ul>
+    </div>
+
+  </body>
+</html>
